@@ -125,7 +125,7 @@ def ai_meme_time(pic):
     print(new_pic)
     return (new_pic)
 
-ai_meme_time(pic)
+# ai_meme_time(pic)
 
 
 @app.route('/', methods=('GET', 'POST'))
