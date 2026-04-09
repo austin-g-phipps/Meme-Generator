@@ -1,0 +1,6 @@
+flask
+bootstrap-flask
+flask-wtf
+wtforms
+requests
+google-genai
