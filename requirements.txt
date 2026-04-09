@@ -4,3 +4,4 @@ flask-wtf
 wtforms
 requests
 google-genai
+gunicorn
